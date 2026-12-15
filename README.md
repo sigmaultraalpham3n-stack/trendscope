@@ -2,7 +2,7 @@
 
 See what's trending on YouTube, Twitch and Kick right now, catch breakouts early, track the channels you care about, and follow how your own channels are doing.
 
-**Website (download, install steps, what the app does): https://sigmaultraalpham3n-stack.github.io/trendscope/**
+**Website (download, install steps, what the app does): https://trendscopeapp.github.io/**
 
 ## Download
 
@@ -36,4 +36,4 @@ Only download Trendscope from this page, its website or the official Trendscope 
 
 ## Website
 
-The website lives in [`docs/`](docs/) and is published with GitHub Pages (Settings > Pages > Deploy from a branch > `main` / `docs`).
+The website lives at https://trendscopeapp.github.io (repo trendscopeapp/trendscopeapp.github.io). `docs/` here only forwards the old address there.
